@@ -1,5 +1,3 @@
-## Docker Useful Commands
-
 **List running containers:**
 
     $ docker ps
