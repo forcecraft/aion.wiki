@@ -5,4 +5,5 @@
 * there should be two kinds of rooms - either the ones that are connected to certain categories (and one for Varia) and there should be an option to create a room by players. The latter one should always be `Varia` though.
 * the previous version linked the answer textbox to chat, so whenever you wrote an answer incorrectly, everybody else could see that and this way get an idea of what the correct answer is and steal your points. This is something to consider. If it gets introduced there should also be a way to ban players who misbehave.
 * since the answer to specific question may take around 30 seconds, there should be an option to `surrender`, so that when nobody knows the answer, people shouldn't be forced to wait for more than half a minute.
+* the notifications shouldn't be displayed in the area that's not strictly connected to the game. Right now the user is sending an answer more or less at the bottom left part of the page and the feedback is displayed at the top right part, which is very far and basically makes you shake your head while playing 
 * all the planned changes to gameplay + statistics + ux were appreciated and should be performed.
