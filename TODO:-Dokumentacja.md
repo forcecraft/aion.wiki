@@ -1,0 +1,1 @@
+- rozszerzyć kontekst poprzedniej aplikacji w pierwszym rozdziale
