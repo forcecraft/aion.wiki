@@ -1,1 +1,1 @@
-- rozszerzyć kontekst poprzedniej aplikacji w pierwszym rozdziale
+- [ ] rozszerzyć kontekst poprzedniej aplikacji w pierwszym rozdziale
