@@ -1,1 +1,4 @@
 - [ ] rozszerzyć kontekst poprzedniej aplikacji w pierwszym rozdziale
+- [ ] opisać zasadę działania Phoenix Presence
+- [ ] opisać metodę działania QuestionChronicle
+- [ ] opisać drzewo Supervisorów
