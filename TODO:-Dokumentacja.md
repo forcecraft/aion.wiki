@@ -2,3 +2,5 @@
 - [ ] opisać zasadę działania Phoenix Presence
 - [ ] opisać metodę działania QuestionChronicle
 - [ ] opisać drzewo Supervisorów
+- [ ] zaprezentować flow rozgrywki na screenach
+- [ ] opisać sposób działania timerów w synchronizacji backendu z frontendem
